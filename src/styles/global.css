@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+html {
+    font-size: 16px;
+    overscroll-behavior: none;
+    min-width: 100vw;
+}
+
+* {
+    font-family: 'Roboto', 'Almarai';
+    scrollbar-color: #f7f7f7;
+    scrollbar-width: thin;
+    --scrollbar-color-thumb: #71b600;
+    --scrollbar-color-track: transparent;
+    --scrollbar-width: thin;
+}
+
+@supports (scrollbar-width: auto) {
+    * {
+        scrollbar-color: var(--scrollbar-color-thumb)
+            var(--scrollbar-color-track);
+        scrollbar-width: var(--scrollbar-width);
+    }
+}
+
+#notificationHeader {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#notificationBody {
+    margin-top: 10px;
+    text-align: center;
+}
+
+#imageContainer {
+    display: flex;
+    align-items: center;
+    height: 100px;
+    object-fit: contain;
+}
+/*  */
+
+html,
+body {
+    margin: 0;
+    background-color: #f7f7f7;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+input[type='number'] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+.gm-style-iw-ch {
+    color: black;
+}
+
+/* remove the default show password eye from edge */
+input::-ms-reveal,
+input::-ms-clear {
+    display: none;
+}
+
+.fadeIn {
+    animation: fadeInAnimation 0.2s linear;
+}
+
+@keyframes fadeInAnimation {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.grow-on-hover {
+    transition: transform 0.1s ease;
+}
+
+.grow-on-hover:hover {
+    transform: scale(1.05);
+}
